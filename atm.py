@@ -1,0 +1,9 @@
+n=int(input())
+s=0
+num=n
+while(num>0):
+    d=num%100
+    num=num-d
+    s+=1
+    num-=100
+print(s)

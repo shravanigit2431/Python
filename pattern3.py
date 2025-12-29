@@ -1,0 +1,7 @@
+n=4
+for i in range(4):
+    for j in range(i):
+        print(" ",end="")
+    for k in range(n-i):
+        print("*",end="")
+    print()
